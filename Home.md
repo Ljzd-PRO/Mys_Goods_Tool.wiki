@@ -4,6 +4,7 @@
 * [🔗README.md](https://github.com/Ljzd-PRO/Mys_Goods_Tool#readme)
 
 ## 文档列表
+#### [Mys_Goods_Tool V2 使用说明](https://github.com/Ljzd-PRO/Mys_Goods_Tool/blob/stable/README.md)
 #### [`tool`工具 使用说明](https://github.com/Ljzd-PRO/Mys_Goods_Tool/blob/stable/Docs/tool.md)
 #### [iOS iSH 运行本程序的说明](https://github.com/Ljzd-PRO/Mys_Goods_Tool/blob/stable/Docs/iSH.md)
 #### [`Address_ID` 手动获取方法](https://github.com/Ljzd-PRO/Mys_Goods_Tool/blob/stable/Docs/Address_ID.md)
