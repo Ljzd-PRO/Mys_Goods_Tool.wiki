@@ -59,8 +59,12 @@
     strings /lib/x86_64-linux-gnu/libc.so.6 | grep GLIBC_
     ```
    
-# 图形界面的兑换模式到了时间不会执行兑换
+## 图形界面的兑换模式到了时间不会执行兑换
 
 - 参考 [#92](https://github.com/Ljzd-PRO/Mys_Goods_Tool/issues/92)
 
 请更新至 [🔗v2.0.1 及以上版本](https://github.com/Ljzd-PRO/Mys_Goods_Tool/releases/latest)。
+
+## 其它
+
+> 测试兑换的时候，建议不要随便拿 摩拉 之类的商品兑换，不然就真的兑换了，原因...它们很少被抢完
