@@ -18,7 +18,7 @@
      - Linux / macOS
          ```shell
          # 授予可执行权限
-         sudo chmod +x ./Mys_Goods_Tool
+         chmod +x ./Mys_Goods_Tool
          # 执行
          ./Mys_Goods_Tool
          ```
