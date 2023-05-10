@@ -5,7 +5,7 @@
 1. **Mys_Goods_Tool V2** 可从  [🔗Releases](https://github.com/Ljzd-PRO/Mys_Goods_Tool/releases)
 页面下载由 GitHub Actions 程序自动打包的可执行文件
 
-2. 下载后解压，进入解压目录，即可在 `dist/` 目录下找到可执行文件 `Mys_Goods_Tool` / `Mys_Goods_Tool.exe`
+2. 下载后解压，进入解压目录，即可在 `dist/` 目录下找到可执行文件 `Mys_Goods_Tool` 或 `Mys_Goods_Tool.exe`
 
 3. 运行可执行文件
    - 双击打开
@@ -18,7 +18,7 @@
      - Linux / macOS
          ```shell
          # 授予可执行权限
-         sudo chmod +x ./Mys_Goods_Tool
+         chmod +x ./Mys_Goods_Tool
          # 执行
          ./Mys_Goods_Tool
          ```
