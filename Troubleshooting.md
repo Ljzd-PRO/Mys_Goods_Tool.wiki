@@ -65,6 +65,10 @@
 
 请更新至 [🔗v2.0.1 及以上版本](https://github.com/Ljzd-PRO/Mys_Goods_Tool/releases/latest)。
 
+## Windows 10 终端图形界面无法正常显示
+
+可前往 Microsoft Store 应用商店安装 [🔗 Windows Terminal](https://www.microsoft.com/store/productId/9N0DX20HK701) 在 Windows 11 上是默认终端软件，拥有精美的图形界面和字体。
+
 ## 其它
 
 > 测试兑换的时候，建议不要随便拿 摩拉 之类的商品兑换，不然就真的兑换了，原因...它们很少被抢完
