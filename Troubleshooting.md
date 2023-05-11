@@ -67,7 +67,7 @@
 
 ## Windows 10 终端图形界面无法正常显示
 
-可前往 Microsoft Store 应用商店安装 [🔗 Windows Terminal](https://www.microsoft.com/store/productId/9N0DX20HK701) 在 Windows 11 上是默认终端软件，拥有精美的图形界面和字体。
+可前往 Microsoft Store 应用商店安装 [🔗Windows Terminal](https://www.microsoft.com/store/productId/9N0DX20HK701)，Windows Terminal 在 Windows 11 上是默认终端软件，拥有精美的图形界面和字体。
 
 ## 其它
 
