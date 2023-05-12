@@ -11,7 +11,7 @@
 ## Ubuntu 运行可执行文件报错 `version 'GLIBC_2.xx' not found`
 
 - 参考 [#91](https://github.com/Ljzd-PRO/Mys_Goods_Tool/issues/91)
-- `version 'GLIBC_2.35' not found` 情况类似
+- 运行 `v2.0.0` - `v2.0.2` 版本构建的可执行文件可能出现`version 'GLIBC_2.35' not found`，因为构建时使用的是 Ubuntu 22.04，这种情况是类似的
 
 ### 概述
 例如可能会出现
