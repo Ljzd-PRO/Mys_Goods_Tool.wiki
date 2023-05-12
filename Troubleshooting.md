@@ -76,7 +76,7 @@
 
 1. 添加一个兑换计划，并退出程序
 2. 打开用户数据文件（默认 `user_data.json`），建议使用代码编辑器如 [🔗VSCode](https://code.visualstudio.com/Download)
-3. 生成未来的时间戳，例如30分钟后的时间戳，你将测试到了这个时间能否成功发出兑换请求  
+3. 生成未来的秒级时间戳，例如30分钟后的时间戳，你将测试到了这个时间能否成功发出兑换请求  
 可使用一些第三方在线工具生成时间戳，例如 https://tool.lu/timestamp
 4. 将 `exchange_plans`(类型为列表) 中 新添加的兑换任务对象 的  
 `good` 字段下的 _`next_time` 以及 `sale_start_time`_ 字段改为上一步生成的时间戳
