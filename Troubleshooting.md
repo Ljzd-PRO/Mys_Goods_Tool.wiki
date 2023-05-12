@@ -63,7 +63,7 @@
 
 - 参考 [#92](https://github.com/Ljzd-PRO/Mys_Goods_Tool/issues/92)
 
-请更新至 [🔗v2.0.1 及以上版本](https://github.com/Ljzd-PRO/Mys_Goods_Tool/releases/latest)。
+请更新至 [🔗v2.0.3 及以上版本](https://github.com/Ljzd-PRO/Mys_Goods_Tool/releases/latest)。
 
 ## Windows 10 终端图形界面无法正常显示
 
