@@ -1,6 +1,6 @@
 **Mys_Goods_Tool** 米游社兑换工具 说明文档
 
-适用于 **v2.0.2** 版本
+适用于 **v2.0.3** 版本
 
 - [🛠️下载安装](Installation)
 - [❓常见问题](Troubleshooting)
