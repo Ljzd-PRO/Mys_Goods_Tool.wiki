@@ -69,6 +69,99 @@
 
 可前往 Microsoft Store 应用商店安装 [🔗Windows Terminal](https://www.microsoft.com/store/productId/9N0DX20HK701)，Windows Terminal 在 Windows 11 上是默认终端软件，拥有精美的图形界面和字体。
 
+## 如何进行测试，保证到了兑换时间能够成功执行兑换
+
+在图形界面中的测试兑换仅仅是测试兑换的**网络请求能否成功发出，使用的参数是否正确**，无法测试定时任务能否成功执行  
+因此你可以手动进行测试：
+
+1. 添加一个兑换计划，并退出程序
+2. 打开用户数据文件（默认 `user_data.json`），建议使用代码编辑器如 [🔗VSCode](https://code.visualstudio.com/Download)
+3. 生成未来的时间戳，例如30分钟后的时间戳，你将测试到了这个时间能否成功发出兑换请求  
+可使用一些第三方在线工具生成时间戳，例如 https://tool.lu/timestamp
+4. 将 `exchange_plans`(类型为列表) 中 新添加的兑换任务对象 的  
+`good` 字段下的 _`next_time` 以及 `sale_start_time`_ 字段改为上一步生成的时间戳
+
+    例如下面 `exchange_plans` 中的 _`1684382400` 和 `1683975600`_（无关内容已省略）：
+    ```json
+    {
+        "exchange_plans": [
+            {
+                "good": {
+                    "type": 1,
+                    "next_time": 1684382400,
+                    "status": "not_in_sell",
+                    "sale_start_time": "1683975600",
+                    "time_by_detail": null,
+                    "next_num": 10,
+                    "account_exchange_num": 0,
+                    "account_cycle_limit": 1,
+                    "account_cycle_type": "forever",
+                    "game_biz": "bbs_cn",
+                    "game": "bbs",
+                    "unlimit": false,
+                    "name": null,
+                    "goods_name": "\u3010\u7c73\u6e38\u793e\u3011\u9e4a\u5de7\u4f73\u610f\u7cfb\u5217 \u4e9a\u514b\u529b\u7acb\u724c",
+                    "goods_id": "2023042711474",
+                    "price": 13400,
+                    "icon": "https://bbs-static.miyoushe.com/static/2023/04/27/53197e9c7e5e6d03176650d5ae0ee8c0_4716853998982683667.jpg"
+                },
+                "address": {
+                    "...": "..."
+                },
+                "account": {
+                    "...": "..."
+                },
+                "game_record": "..."
+            },
+            {
+            "...": "..."
+            }
+        ],
+        "...": "..."
+    }
+    ```
+   修改为未来的 2023-05-13 02:20:00 的时间戳 `1683915600` ：
+    ```json
+    {
+        "exchange_plans": [
+            {
+                "good": {
+                    "type": 1,
+                    "next_time": 1683915600,
+                    "status": "not_in_sell",
+                    "sale_start_time": "1683915600",
+                    "time_by_detail": null,
+                    "next_num": 10,
+                    "account_exchange_num": 0,
+                    "account_cycle_limit": 1,
+                    "account_cycle_type": "forever",
+                    "game_biz": "bbs_cn",
+                    "game": "bbs",
+                    "unlimit": false,
+                    "name": null,
+                    "goods_name": "\u3010\u7c73\u6e38\u793e\u3011\u9e4a\u5de7\u4f73\u610f\u7cfb\u5217 \u4e9a\u514b\u529b\u7acb\u724c",
+                    "goods_id": "2023042711474",
+                    "price": 13400,
+                    "icon": "https://bbs-static.miyoushe.com/static/2023/04/27/53197e9c7e5e6d03176650d5ae0ee8c0_4716853998982683667.jpg"
+                },
+                "address": {
+                    "...": "..."
+                },
+                "account": {
+                    "...": "..."
+                },
+                "game_record": "..."
+            },
+            {
+            "...": "..."
+            }
+        ],
+        "...": "..."
+    }
+    ```
+5. 启动程序，进入兑换模式，等待程序完成兑换。  
+    如果无法成功执行，可查看日志分析原因。如果不知道原因，可以前往 [🔗issues](https://github.com/Ljzd-PRO/Mys_Goods_Tool/issues) 报告问题。
+
 ## 其它
 
 > 测试兑换的时候，建议不要随便拿 摩拉 之类的商品兑换，不然就真的兑换了，原因...它们很少被抢完
