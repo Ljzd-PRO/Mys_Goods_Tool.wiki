@@ -162,6 +162,10 @@
 5. 启动程序，进入兑换模式，等待程序完成兑换。  
     如果无法成功执行，可查看日志分析原因。如果不知道原因，可以前往 [🔗issues](https://github.com/Ljzd-PRO/Mys_Goods_Tool/issues) 报告问题。
 
+## 抢不到商品
+- 可打开用户数据文件（默认 `user_data.json`），修改其中的 `preference`.`exchange_latency` 为 `0`，即不延迟兑换
+- 可修改用户数据文件里的 `preference`.`exchange_thread_count`，即兑换线程，可适当增大其数值
+
 ## 其它
 
 > 测试兑换的时候，建议不要随便拿 摩拉 之类的商品兑换，不然就真的兑换了，原因...它们很少被抢完
