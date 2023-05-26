@@ -170,15 +170,12 @@
 目前程序中已经更新至 GT4，但测试发现实际上验证结果数据不被米哈游服务器接受，无法发送验证码。
 > 详情：https://github.com/Ljzd-PRO/Mys_Goods_Tool/issues/105#issuecomment-1552727784
 
-目前暂时无法解决，但你可以前往 [🔗米哈游通信证页面](https://user.mihoyo.com/#/login/captcha) 手动发送验证码，发送后*
+目前暂时无法解决，但你可以前往 [🔗米哈游通行证页面](https://user.mihoyo.com/#/login/captcha) 手动发送验证码，发送后*
 *不要在网页上使用验证码**登录，而是**把验证码输入到程序**中进行登录。
 
 ## 抢不到商品
 - 可打开用户数据文件（默认 `user_data.json`），修改其中的 `preference`.`exchange_latency` 为 `0`，即不延迟兑换
 - 可修改用户数据文件里的 `preference`.`exchange_thread_count`，即兑换线程，可适当增大其数值
-
-## 人机验证后卡在发送验证码
-- 目前无解，但可以前往 [🔗米哈游通信证登录页](https://user.mihoyo.com/#/login/captcha) 手动获取短信验证码，但不要在网页上使用验证码登录，而是把验证码填入程序对应文本框中进行登录
 
 ## 其它
 
