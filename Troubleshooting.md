@@ -160,7 +160,17 @@
     }
     ```
 5. 启动程序，进入兑换模式，等待程序完成兑换。  
-    如果无法成功执行，可查看日志分析原因。如果不知道原因，可以前往 [🔗issues](https://github.com/Ljzd-PRO/Mys_Goods_Tool/issues) 报告问题。
+   如果无法成功执行，可查看日志分析原因。如果不知道原因，可以前往 [🔗issues](https://github.com/Ljzd-PRO/Mys_Goods_Tool/issues)
+   报告问题。
+
+## 人机验证完成后 发送短信验证码失败 或 卡在加载中
+
+这是由于米哈游使用了极验第四代 GT4 人机验证，  
+目前程序中已经更新至 GT4，但测试发现实际上验证结果数据不被米哈游服务器接受，无法发送验证码。
+> 详情：https://github.com/Ljzd-PRO/Mys_Goods_Tool/issues/105#issuecomment-1552727784
+
+目前暂时无法解决，但你可以前往 [🔗米哈游通信证页面](https://user.mihoyo.com/#/login/captcha) 手动发送验证码，发送后*
+*不要在网页上使用验证码**登录，而是**把验证码输入到程序**中进行登录。
 
 ## 其它
 
