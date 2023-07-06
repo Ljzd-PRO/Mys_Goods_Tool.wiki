@@ -3,25 +3,32 @@
 ## 方式一 - 下载已构建的可执行文件
 
 1. **Mys_Goods_Tool V2** 可从  [🔗Releases](https://github.com/Ljzd-PRO/Mys_Goods_Tool/releases)
-页面下载由 GitHub Actions 程序自动打包的可执行文件
+   页面下载由 GitHub Actions 程序自动打包的可执行文件
 
 2. 下载后解压，进入解压目录，即可在 `dist/` 目录下找到可执行文件 `Mys_Goods_Tool` 或 `Mys_Goods_Tool.exe`
 
-3. 运行可执行文件
-   - 双击打开
-   - 如果出现了日志没有的报错信息，但由于程序自动关闭而很难观察到，  
-   可在程序目录下打开终端，执行下面的命令来运行
-     - Windows
-         ```powershell
-         .\Mys_Goods_Tool.exe
-         ```
-     - Linux / macOS
-         ```shell
-         # 授予可执行权限
-         chmod +x ./Mys_Goods_Tool
-         # 执行
-         ./Mys_Goods_Tool
-         ```
+3. _可选_：对于**非 Windows** 的操作系统，可安装 `uvloop` 包，以获得更好的性能  
+   使用软件包管理器如 apt 安装
+    ```shell
+    sudo apt install python3-uvloop
+    ```
+   其他软件包管理器请自行查询资料
+
+4. 运行可执行文件
+    - 双击打开
+    - 如果出现了日志没有的报错信息，但由于程序自动关闭而很难观察到，  
+      可在程序目录下打开终端，执行下面的命令来运行
+        - Windows
+            ```powershell
+            .\Mys_Goods_Tool.exe
+            ```
+        - Linux / macOS
+            ```shell
+            # 授予可执行权限
+            chmod +x ./Mys_Goods_Tool
+            # 执行
+            ./Mys_Goods_Tool
+            ```
 
 ## 方式二 - 通过 PyPI 下载包
 
@@ -44,13 +51,13 @@
     pip install mys-goods-tool
     ```
 3. _可选_：对于**非 Windows** 的操作系统，可安装 `uvloop` 包，以获得更好的性能
-    - 使用系统包管理器如 apt, HomeBrew 安装（推荐）
+    - 使用软件包管理器如 apt 安装（推荐）
         ```shell
         sudo apt install python3-uvloop
         ```
       注意：如果使用了Virtualenv，需要修改虚拟环境目录下的 `pyvenv.cfg` 文件的 `include-system-site-packages` 为 `true`
       以支持导入系统包  
-      其他系统包管理器、虚拟环境请自行查询资料
+      其他软件包管理器、虚拟环境请自行查询资料
     - 使用 `pip` 安装
         ```shell
         pip install mys-goods-tool[uvloop]
