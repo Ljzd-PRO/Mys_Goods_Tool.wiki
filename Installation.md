@@ -44,6 +44,13 @@
     pip install mys-goods-tool
     ```
 3. _可选_：对于**非 Windows** 的操作系统，可安装 `uvloop` 包，以获得更好的性能
+    - 使用系统包管理器如 apt, HomeBrew 安装（推荐）
+        ```shell
+        sudo apt install python3-uvloop
+        ```
+      注意：如果使用了Virtualenv，需要修改虚拟环境目录下的 `pyvenv.cfg` 文件的 `include-system-site-packages` 为 `true`
+      以支持导入系统包  
+      其他系统包管理器、虚拟环境请自行查询资料
     - 使用 `pip` 安装
         ```shell
         pip install mys-goods-tool[uvloop]
@@ -52,7 +59,7 @@
         ```shell
         poetry install mys-goods-tool --with uvloop
         ```
-    
+
 4. 运行，注意用户数据文件和日志默认将在**当前工作目录**下生成
     ```shell
     python -m mys_goods_tool
