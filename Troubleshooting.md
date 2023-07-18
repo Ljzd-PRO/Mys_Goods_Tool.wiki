@@ -176,6 +176,9 @@
 - 可打开用户数据文件（默认 `user_data.json`），修改其中的 `preference`.`exchange_latency` 为 `0`，即不延迟兑换
 - 可修改用户数据文件里的 `preference`.`exchange_thread_count`，即兑换线程，可适当增大其数值
 
+## 点击添加兑换计划的按钮后闪退
+打开用户数据文件（默认 `user_data.json`），修改其中的 `exchange_plans` 为 `[]`，即手动清空兑换计划，再打开程序
+
 ## 其它
 
 > 测试兑换的时候，建议不要随便拿 摩拉 之类的商品兑换，不然就真的兑换了，原因...它们很少被抢完
