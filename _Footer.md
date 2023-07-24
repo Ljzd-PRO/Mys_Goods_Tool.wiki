@@ -3,5 +3,4 @@
 [安装](Installation) |
 [启动参数](Arguments) |
 [插件配置](Configuration) |
-[常见问题](Troubleshooting) |
 [源码说明](Source-Structure)
