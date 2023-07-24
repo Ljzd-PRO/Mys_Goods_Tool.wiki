@@ -3,6 +3,5 @@
 适用于 **v2.1.0** 版本
 
 - [🛠️下载安装](Installation)
-- [❓常见问题](Troubleshooting)
 - [⚙️偏好设置](Configuration)
 - [📃️代码结构](Source-Structure)
